@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 186" width="100%" role="img" aria-label="StikSound local media encoding pipeline diagram">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E1316"/>
+      <stop offset="50%" stop-color="#141C21"/>
+      <stop offset="100%" stop-color="#0E1513"/>
+    </linearGradient>
+    <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#25D366"/>
+      <stop offset="50%" stop-color="#5CE1E6"/>
+      <stop offset="100%" stop-color="#FFB84D"/>
+    </linearGradient>
+    <style>
+      .nodeTitle { font: 700 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F1F5F4; }
+      .nodeSub { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9EB0BA; }
+      .accentGreen { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #47F286; }
+      .accentAmber { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #FFB84D; }
+      .accentCyan { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5CE1E6; }
+
+      @keyframes dashMove {
+        from { stroke-dashoffset: 36; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flowDash {
+        stroke-dasharray: 8 10;
+        animation: dashMove 1.15s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="184" rx="18" fill="url(#pipeBg)" stroke="#253037" stroke-width="2"/>
+
+  <!-- Connectors with animated glowing pulses -->
+  <path d="M 272 56 C 314 56, 314 93, 356 93" fill="none" stroke="#25D366" stroke-width="2.5" class="flowDash"/>
+  <path d="M 272 130 C 314 130, 314 93, 356 93" fill="none" stroke="#FFB84D" stroke-width="2.5" class="flowDash"/>
+  <path d="M 644 93 C 686 93, 686 56, 728 56" fill="none" stroke="#5CE1E6" stroke-width="2.5" class="flowDash"/>
+  <path d="M 644 93 C 686 93, 686 130, 728 130" fill="none" stroke="#25D366" stroke-width="2.5" class="flowDash"/>
+
+  <!-- Left Input 1: Visual -->
+  <g transform="translate(22, 22)">
+    <rect width="250" height="66" rx="14" fill="#171E23" stroke="#25D366" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="16" y="27" class="nodeTitle">Visual · 1:1 Cropper</text>
+    <text x="16" y="47" class="nodeSub">PNG · JPG · WebP · GIF (≤512px)</text>
+  </g>
+
+  <!-- Left Input 2: Audio -->
+  <g transform="translate(22, 98)">
+    <rect width="250" height="66" rx="14" fill="#171E23" stroke="#FFB84D" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="16" y="27" class="nodeTitle">Audio · 1024-Peak Trim</text>
+    <text x="16" y="47" class="nodeSub">Local / MyInstants · 5s | 10s</text>
+  </g>
+
+  <!-- Center Engine -->
+  <g transform="translate(356, 36)">
+    <rect width="288" height="114" rx="16" fill="#12211A" stroke="url(#flowLine)" stroke-width="2"/>
+    <text x="20" y="30" class="accentGreen">ON-DEVICE MEDIA ENGINE</text>
+    <text x="20" y="54" class="nodeTitle">MediaCodec + MediaMuxer</text>
+    <text x="20" y="76" class="accentCyan">EGL14/GLES20 → H.264 (30fps)</text>
+    <text x="20" y="96" class="accentAmber">PCM Resampler → 48 kHz AAC</text>
+  </g>
+
+  <!-- Right Output 1: Gallery -->
+  <g transform="translate(728, 22)">
+    <rect width="250" height="66" rx="14" fill="#171E23" stroke="#5CE1E6" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="16" y="27" class="nodeTitle">Movies/StikSound</text>
+    <text x="16" y="47" class="nodeSub">MediaStore · Sticker Tray Ready</text>
+  </g>
+
+  <!-- Right Output 2: Direct WhatsApp -->
+  <g transform="translate(728, 98)">
+    <rect width="250" height="66" rx="14" fill="#0E3520" stroke="#25D366" stroke-width="1.8"/>
+    <text x="16" y="27" class="nodeTitle">Direct WhatsApp Share</text>
+    <text x="16" y="47" class="accentGreen">WhatsApp &amp; Business · Audio MP4</text>
+  </g>
+</svg>

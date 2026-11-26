@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="StikSound Android animated studio banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1012"/>
+      <stop offset="55%" stop-color="#12191D"/>
+      <stop offset="100%" stop-color="#0D1512"/>
+    </linearGradient>
+    <radialGradient id="emeraldGlow" cx="18%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#25D366" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#25D366" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#25D366" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="85%" cy="35%" r="36%">
+      <stop offset="0%" stop-color="#FFB84D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFB84D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stickerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3BF07D"/>
+      <stop offset="100%" stop-color="#19B854"/>
+    </linearGradient>
+    <linearGradient id="peelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B8FFD1"/>
+      <stop offset="100%" stop-color="#0F7A38"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#25D366"/>
+      <stop offset="60%" stop-color="#5CE1E6"/>
+      <stop offset="100%" stop-color="#FFB84D"/>
+    </linearGradient>
+    <pattern id="studioGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#253037" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="24"/>
+    </clipPath>
+    <style>
+      .title { font: 700 58px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #F1F5F4; letter-spacing: -1.5px; }
+      .subtitle { font: 500 20px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #9EB0BA; }
+      .chipText { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #47F286; }
+      .chipAmber { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #FFB84D; }
+      .chipCyan { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #5CE1E6; }
+
+      @keyframes eqPulse1 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+      @keyframes eqPulse2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+      @keyframes eqPulse3 { 0%, 100% { transform: scaleY(0.6); } 40% { transform: scaleY(1); } 80% { transform: scaleY(0.3); } }
+      @keyframes playheadSweep { 0% { transform: translateX(0px); } 100% { transform: translateX(350px); } }
+      @keyframes floatSticker { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes ringPulse { 0% { opacity: 0.55; transform: scale(0.96); } 50% { opacity: 0.15; transform: scale(1.06); } 100% { opacity: 0.55; transform: scale(0.96); } }
+
+      .stickerFloat { animation: floatSticker 4.2s ease-in-out infinite; }
+      .ringAnim { transform-origin: 155px 160px; animation: ringPulse 3.6s ease-in-out infinite; }
+      .b1 { transform-box: fill-box; transform-origin: center; animation: eqPulse1 1.2s ease-in-out infinite; }
+      .b2 { transform-box: fill-box; transform-origin: center; animation: eqPulse2 1.05s ease-in-out infinite; }
+      .b3 { transform-box: fill-box; transform-origin: center; animation: eqPulse3 1.35s ease-in-out infinite; }
+      .b4 { transform-box: fill-box; transform-origin: center; animation: eqPulse1 0.95s ease-in-out infinite 0.2s; }
+      .b5 { transform-box: fill-box; transform-origin: center; animation: eqPulse2 1.25s ease-in-out infinite 0.35s; }
+      .playhead { animation: playheadSweep 4.5s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#studioGrid)"/>
+    <rect width="1200" height="320" fill="url(#emeraldGlow)"/>
+    <rect width="1200" height="320" fill="url(#amberGlow)"/>
+    <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="#253037" stroke-width="2"/>
+
+    <!-- Subtle radar ripples behind sticker -->
+    <circle cx="155" cy="160" r="102" fill="none" stroke="#25D366" stroke-width="1.2" stroke-dasharray="6 6" class="ringAnim"/>
+    <circle cx="155" cy="160" r="126" fill="none" stroke="#5CE1E6" stroke-width="1" opacity="0.22"/>
+
+    <!-- Floating peeled sticker emblem -->
+    <g class="stickerFloat">
+      <path d="M 85 110 C 85 93 98 80 115 80 L 195 80 C 212 80 225 93 225 110 L 225 184 L 179 230 L 115 230 C 98 230 85 217 85 200 Z" fill="url(#stickerGrad)"/>
+      <!-- Peeled corner -->
+      <path d="M 179 230 L 179 196 C 179 189 185 184 192 184 L 225 184 Z" fill="url(#peelGrad)"/>
+      <!-- Animated inner sound bars -->
+      <rect x="114" y="142" width="12" height="36" rx="6" fill="#FFFFFF" class="b1"/>
+      <rect x="134" y="122" width="12" height="74" rx="6" fill="#FFB84D" class="b2"/>
+      <rect x="154" y="108" width="12" height="96" rx="6" fill="#FFFFFF" class="b3"/>
+      <rect x="174" y="128" width="12" height="62" rx="6" fill="#FFB84D" class="b4"/>
+      <rect x="194" y="146" width="12" height="28" rx="6" fill="#FFFFFF" class="b5"/>
+    </g>
+
+    <!-- Title & Tagline -->
+    <text x="275" y="138" class="title">StikSound</text>
+    <text x="277" y="176" class="subtitle">Local WhatsApp Sound Sticker Studio for Android</text>
+
+    <!-- Spec Pills -->
+    <g transform="translate(277, 206)">
+      <rect x="0" y="0" width="154" height="32" rx="10" fill="#0E3520" stroke="#25D366" stroke-opacity="0.5"/>
+      <text x="16" y="21" class="chipText">100% ON-DEVICE</text>
+
+      <rect x="168" y="0" width="180" height="32" rx="10" fill="#103438" stroke="#5CE1E6" stroke-opacity="0.45"/>
+      <text x="184" y="21" class="chipCyan">H.264 + 48kHz AAC</text>
+
+      <rect x="362" y="0" width="146" height="32" rx="10" fill="#3D2A0D" stroke="#FFB84D" stroke-opacity="0.5"/>
+      <text x="378" y="21" class="chipAmber">GIF · PNG · MP3</text>
+    </g>
+
+    <!-- Right-side interactive-look waveform trimmer card -->
+    <g transform="translate(795, 76)">
+      <rect x="0" y="0" width="365" height="168" rx="18" fill="#141A1E" stroke="#33414A" stroke-width="1.5"/>
+      <text x="18" y="28" class="chipText">WAVEFORM TRIM · 1024 PEAKS</text>
+      <rect x="285" y="12" width="62" height="22" rx="7" fill="#0E3520" stroke="#25D366" stroke-opacity="0.6"/>
+      <text x="299" y="27" class="chipText">10.0s</text>
+
+      <!-- Selected trim region tint -->
+      <rect x="14" y="48" width="337" height="82" rx="10" fill="#25D366" fill-opacity="0.10" stroke="#25D366" stroke-width="1.5"/>
+
+      <!-- 26 animated waveform bars -->
+      <g fill="url(#waveGrad)">
+        <rect x="26" y="74" width="6" height="30" rx="3" class="b1"/>
+        <rect x="38" y="64" width="6" height="50" rx="3" class="b2"/>
+        <rect x="50" y="56" width="6" height="66" rx="3" class="b3"/>
+        <rect x="62" y="70" width="6" height="38" rx="3" class="b4"/>
+        <rect x="74" y="60" width="6" height="58" rx="3" class="b5"/>
+        <rect x="86" y="52" width="6" height="74" rx="3" class="b1"/>
+        <rect x="98" y="68" width="6" height="42" rx="3" class="b2"/>
+        <rect x="110" y="58" width="6" height="62" rx="3" class="b3"/>
+        <rect x="122" y="54" width="6" height="70" rx="3" class="b4"/>
+        <rect x="134" y="72" width="6" height="34" rx="3" class="b5"/>
+        <rect x="146" y="62" width="6" height="54" rx="3" class="b1"/>
+        <rect x="158" y="52" width="6" height="74" rx="3" class="b2"/>
+        <rect x="170" y="60" width="6" height="58" rx="3" class="b3"/>
+        <rect x="182" y="74" width="6" height="30" rx="3" class="b4"/>
+        <rect x="194" y="64" width="6" height="50" rx="3" class="b5"/>
+        <rect x="206" y="54" width="6" height="70" rx="3" class="b1"/>
+        <rect x="218" y="68" width="6" height="42" rx="3" class="b2"/>
+        <rect x="230" y="58" width="6" height="62" rx="3" class="b3"/>
+        <rect x="242" y="52" width="6" height="74" rx="3" class="b4"/>
+        <rect x="254" y="66" width="6" height="46" rx="3" class="b5"/>
+        <rect x="266" y="60" width="6" height="58" rx="3" class="b1"/>
+        <rect x="278" y="72" width="6" height="34" rx="3" class="b2"/>
+        <rect x="290" y="56" width="6" height="66" rx="3" class="b3"/>
+        <rect x="302" y="64" width="6" height="50" rx="3" class="b4"/>
+        <rect x="314" y="70" width="6" height="38" rx="3" class="b5"/>
+        <rect x="326" y="62" width="6" height="54" rx="3" class="b1"/>
+      </g>
+
+      <!-- Sweeping amber playhead -->
+      <g clip-path="inset(48px 14px 38px 14px round 10px)">
+        <g class="playhead">
+          <line x1="14" y1="48" x2="14" y2="130" stroke="#FFB84D" stroke-width="2.5"/>
+          <circle cx="14" cy="52" r="4" fill="#FFB84D"/>
+        </g>
+      </g>
+
+      <!-- Footer telemetry -->
+      <text x="18" y="152" class="chipAmber">00:01.2</text>
+      <text x="150" y="152" class="chipText">512×512 MP4</text>
+      <text x="296" y="152" class="chipAmber">00:06.2</text>
+    </g>
+  </g>
+</svg>

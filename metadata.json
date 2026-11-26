@@ -1,0 +1,6 @@
+{
+  "name": "StikSound",
+  "description": "Create WhatsApp sound stickers locally on Android by combining square-cropped images or animated GIFs with trimmed audio clips into MP4 videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

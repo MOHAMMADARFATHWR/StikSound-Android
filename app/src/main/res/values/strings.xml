@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">StikSound</string>
+    <string name="app_subtitle">Local WhatsApp Sound Sticker Studio</string>
+
+    <!-- Top bar & project actions -->
+    <string name="action_save_project">Save Project</string>
+    <string name="action_load_project">Load Project</string>
+    <string name="action_whatsapp_guide">WhatsApp Guide</string>
+    <string name="action_more_options">Project options</string>
+    <string name="action_reset_project">Reset workspace</string>
+
+    <!-- Image / Sticker stage -->
+    <string name="section_sticker_stage">1. Sticker Visual (1:1)</string>
+    <string name="action_pick_image">Pick Image or GIF</string>
+    <string name="action_change_image">Change</string>
+    <string name="stage_empty_title">Drop your sticker visual</string>
+    <string name="stage_empty_subtitle">PNG, JPG, WebP or animated GIF · up to 20 MB</string>
+    <string name="crop_drag_hint">Drag to frame 1:1 square</string>
+    <string name="crop_reset">Center</string>
+    <string name="background_fill_label">Alpha Background Fill</string>
+    <string name="background_white">White</string>
+    <string name="background_black">Black</string>
+    <string name="background_custom">Custom</string>
+    <string name="background_mp4_note">MP4 replaces transparency with this color</string>
+
+    <!-- Custom Color Picker -->
+    <string name="color_picker_title">Background Fill Color</string>
+    <string name="color_picker_hex_label">Hex Code</string>
+    <string name="color_picker_hue">Hue</string>
+    <string name="color_picker_saturation">Saturation</string>
+    <string name="color_picker_brightness">Brightness</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Audio & Waveform -->
+    <string name="section_audio_studio">2. Audio Track &amp; Trim</string>
+    <string name="action_pick_audio">Local Audio</string>
+    <string name="action_myinstants">MyInstants URL</string>
+    <string name="audio_empty_title">Add a sound clip</string>
+    <string name="audio_empty_subtitle">MP3, WAV, M4A, OGG, AAC · max 25 MB · max 3 min</string>
+    <string name="duration_5s">5s</string>
+    <string name="duration_10s">10s</string>
+    <string name="waveform_analyzing">Decoding PCM waveform…</string>
+    <string name="waveform_drag_hint">Tap or drag window · drag handles to trim</string>
+    <string name="label_start">START</string>
+    <string name="label_duration">CLIP</string>
+    <string name="label_end">END</string>
+    <string name="action_play_loop">Loop Preview</string>
+    <string name="action_stop_preview">Stop</string>
+
+    <!-- MyInstants Dialog -->
+    <string name="myinstants_dialog_title">Import from MyInstants</string>
+    <string name="myinstants_dialog_desc">Paste a public https://myinstants.com sound page or direct MP3 URL. Downloaded locally with a 20s timeout and 25 MB limit.</string>
+    <string name="myinstants_url_label">MyInstants HTTPS URL</string>
+    <string name="myinstants_url_placeholder">https://www.myinstants.com/en/instant/…</string>
+    <string name="action_fetch_sound">Fetch Sound</string>
+    <string name="myinstants_fetching">Fetching audio securely…</string>
+
+    <!-- Export & Status -->
+    <string name="action_export_mp4">Export Sound Sticker (.MP4)</string>
+    <string name="action_save_mp4_short">Save MP4</string>
+    <string name="action_share_whatsapp_short">WhatsApp</string>
+    <string name="action_share_whatsapp_audio">Share to WhatsApp (Audio)</string>
+    <string name="action_share_more_apps">More Apps</string>
+    <string name="export_ready_hint">100% on-device · H.264 + 48 kHz AAC · Saved to Movies/StikSound</string>
+    <string name="export_need_both_hint">Select an image/GIF and an audio clip to export or share</string>
+    <string name="export_stage_preparing">Preparing media pipeline…</string>
+    <string name="export_stage_video">Encoding H.264 video frames…</string>
+    <string name="export_stage_audio">Resampling &amp; encoding 48 kHz AAC…</string>
+    <string name="export_stage_gallery">Saving to Movies/StikSound…</string>
+    <string name="export_success_title">Saved to Movies/StikSound!</string>
+    <string name="export_success_subtitle">Your sound sticker MP4 is ready in your gallery.</string>
+
+    <!-- WhatsApp Account Picker & Fallback -->
+    <string name="whatsapp_picker_title">Share Sound Sticker via…</string>
+    <string name="whatsapp_picker_subtitle">Both WhatsApp apps are installed. Choose where to send your audio-enabled MP4:</string>
+    <string name="whatsapp_app_standard">WhatsApp</string>
+    <string name="whatsapp_app_business">WhatsApp Business</string>
+    <string name="whatsapp_fallback_notice">WhatsApp not installed — opening Android share sheet instead.</string>
+    <string name="whatsapp_share_error">Could not launch share sheet for this video.</string>
+
+    <!-- WhatsApp Helper Sheet -->
+    <string name="whatsapp_guide_title">How to Add as a WhatsApp Sticker</string>
+    <string name="whatsapp_guide_subtitle">Follow these steps so WhatsApp imports your MP4 into the sticker tray instead of sending a plain video:</string>
+    <string name="whatsapp_step_1_title">Open any WhatsApp chat</string>
+    <string name="whatsapp_step_1_desc">Go to the conversation where you want to send or save your sound sticker.</string>
+    <string name="whatsapp_step_2_title">Tap the Sticker icon</string>
+    <string name="whatsapp_step_2_desc">Tap the Emoji/Sticker button in the message bar and switch to the Stickers tab.</string>
+    <string name="whatsapp_step_3_title">Tap Create (+)</string>
+    <string name="whatsapp_step_3_desc">Choose the Create (+) sticker button inside WhatsApp\'s sticker drawer.</string>
+    <string name="whatsapp_step_4_title">Pick your MP4 from Movies/StikSound</string>
+    <string name="whatsapp_step_4_desc">Select your newly exported MP4 file from Gallery to import it directly into your sticker pack.</string>
+    <string name="whatsapp_direct_share_warning">Direct Share sends your MP4 immediately with full 48 kHz audio as a chat video. To save it into WhatsApp\'s sticker tray, use Create (+) from Movies/StikSound.</string>
+    <string name="action_open_whatsapp">Open WhatsApp</string>
+    <string name="action_share_mp4">Share as Video</string>
+    <string name="action_done">Done</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_sticker_placeholder">Sticker stage placeholder illustration</string>
+    <string name="cd_sticker_preview">Square cropped sticker preview</string>
+    <string name="cd_waveform_canvas">Interactive audio waveform trimmer</string>
+    <string name="cd_play_preview">Play or stop audio loop preview</string>
+    <string name="cd_custom_color">Open custom color picker</string>
+    <string name="cd_project_menu">Open project bundle menu</string>
+    <string name="cd_whatsapp_help">Open WhatsApp import guide</string>
+</resources>
